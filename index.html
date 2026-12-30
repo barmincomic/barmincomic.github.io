@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>barmincomic</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #0b1f3a; /* Azul oscuro */
+      color: #f2f4f8;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    /* Barra de arriba */
+    header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px 24px;
+      background: #08172b; /* Azul un poco más oscuro para separar */
+      border-bottom: 1px solid #1b3a63;
+    }
+    header img {
+      height: 36px; /* Tamaño del logo */
+      width: auto;
+      display: block;
+    }
+    header .marca {
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 16px;
+    }
+    /* Contenido principal */
+    main {
+      min-height: calc(100vh - 70px);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    p {
+      margin: 0;
+      color: #b7c7dc;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Logo barmincomic">
+    <span class="marca">barmincomic</span>
+  </header>
+
+  <main>
+    <div>
+      <h1>Barmin</h1>
+      <p>Tormenta Perpetua — Próximamente</p>
+    </div>
+  </main>
+</body>
+</html>
